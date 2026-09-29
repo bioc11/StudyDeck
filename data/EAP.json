@@ -37,8 +37,8 @@
           "cards": []
         },
         {
-          "title": "Python — Σετ 1: Βασικές ασκήσεις",
-          "description": "Βασικές ασκήσεις σε Python: μετατροπές, εμβαδά, μέσος όρος",
+          "title": "Python — Σετ 1: Βασικές ασκήσεις & Θεωρία",
+          "description": "Βασικές ασκήσεις και ερωτήσεις θεωρίας στην Python",
           "dataFile": "data/EAP/PlhPro/PlhProPythonSet1.json",
           "cards": []
         }

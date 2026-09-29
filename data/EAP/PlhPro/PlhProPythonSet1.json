@@ -1,21 +1,366 @@
 {
-  "title": "Python — Σετ 1: Βασικές ασκήσεις",
-  "description": "Βασικές ασκήσεις σε Python",
+  "title": "Python - Βασική Θεωρία & Ασκήσεις",
+  "description": "Θεωρία και προοδευτικές ασκήσεις Python. Η σειρά ξεκινά από βασικές έννοιες και καταλήγει σε συνδυαστικές ασκήσεις με συνθήκες.",
   "cards": [
     {
       "id": "1",
-      "question": "Άσκηση 1 — Μετατροπές θερμοκρασίας\n\nΓράψε ένα πρόγραμμα που ζητά από τον χρήστη μια θερμοκρασία σε βαθμούς Κελσίου και εμφανίζει την αντίστοιχη θερμοκρασία σε βαθμούς Φαρενάιτ.",
-      "answer": "```python\ncelcius = float(input(\"Δωσε μου την θερμοκρασια σε βαθμους κελσιου: \"))\nfahrenheit = str(celcius*9 / 5 +32)\nprint(\"Η θερμοκρασια σε βαθμους Φαρεναιτ ειναι: \" + fahrenheit)\n```"
+      "section": "theory",
+      "question": "Ποιο από τα παρακάτω ονόματα μεταβλητών είναι έγκυρο σύμφωνα με τους κανόνες ονοματοδοσίας της Python?\n\n- `1_user_age`\n- `_user_age`\n- `user-age`\n- `user age`",
+      "answer": "`_user_age`\n\n**Εξήγηση:** Τα ονόματα μεταβλητών μπορούν να περιέχουν γράμματα, αριθμούς και κάτω παύλα (`_`), αλλά δεν μπορούν να ξεκινούν με αριθμό ούτε να περιέχουν κενά ή παύλες."
     },
     {
       "id": "2",
-      "question": "Άσκηση 2 — Εμβαδόν ορθογωνίου\n\nΓράψε ένα πρόγραμμα που ζητά από τον χρήστη το μήκος και το πλάτος ενός ορθογωνίου και εμφανίζει το εμβαδόν και την περίμετρό του.",
-      "answer": "```python\nlength = float(input(\"Δωσε μηκος: \"))\nwidth = float(input(\"Δωσε πλατος: \"))\narea = str(length*width)\nprint(\"Το εμβαδον ισουται με: \" + area)\nperimeter = str(2*length + 2*width)\nprint(\"Η περιμετρος ισουται με: \" + perimeter)\n```"
+      "section": "theory",
+      "question": "Τι επιστρέφει πάντα η συνάρτηση `input()` στην Python;",
+      "answer": "Μια συμβολοσειρά (`str`).\n\n**Εξήγηση:** Η `input()` επιστρέφει πάντα κείμενο. Αν θέλουμε να χρησιμοποιήσουμε την είσοδο ως αριθμό, πρέπει να κάνουμε μετατροπή, για παράδειγμα με `int()` ή `float()`."
     },
     {
       "id": "3",
-      "question": "Άσκηση 3 — Μέσος όρος\n\nΓράψε ένα πρόγραμμα που ζητά από τον χρήστη τρεις αριθμούς και εμφανίζει τον μέσο όρο τους.",
-      "answer": "```python\nnum1 = float(input(\"Δώσε μου τον πρώτο αριθμο: \"))\nnum2 = float(input(\"Δώσε μου τον δευτερο αριθμο: \"))\nnum3 = float(input(\"Δώσε μου τον τριτο αριθμο: \"))\nmesos_oros = (num1 + num2 + num3) / 3\nprint(\"Ο μέσος όρος ειναι:\" + str(mesos_oros))\n```"
+      "section": "theory",
+      "question": "Τι θα τυπώσει ο παρακάτω κώδικας;\n```python\nx = \"10\"\ny = \"20\"\nprint(x + y)\n```",
+      "answer": "`1020`\n\n**Εξήγηση:** Οι μεταβλητές είναι `str`, οπότε το `+` ενώνει τις δύο συμβολοσειρές (concatenation) αντί να κάνει αριθμητική πρόσθεση."
+    },
+    {
+      "id": "4",
+      "section": "theory",
+      "question": "Ποιο είναι το αποτέλεσμα της εκτέλεσης της εντολής `print(type(5 / 2))` στην Python 3;",
+      "answer": "`<class 'float'>`\n\n**Εξήγηση:** Στην Python 3, η `/` κάνει κανονική διαίρεση και επιστρέφει `float`, ακόμη και όταν και οι δύο τελεστές είναι ακέραιοι."
+    },
+    {
+      "id": "5",
+      "section": "theory",
+      "question": "Ποιο είναι το αποτέλεσμα της έκφρασης `17 // 5` και σε τι διαφέρει από το `17 / 5`;",
+      "answer": "`17 // 5` δίνει `3`, ενώ `17 / 5` δίνει `3.4`.\n\n**Εξήγηση:** Ο `//` είναι ο τελεστής floor division, ενώ ο `/` πραγματοποιεί κανονική διαίρεση."
+    },
+    {
+      "id": "6",
+      "section": "theory",
+      "question": "Ποιο είναι το αποτέλεσμα της έκφρασης `17.5 // 3` και τι επιστρέφει;",
+      "answer": "`5.0`\n\n**Εξήγηση:** Ο τελεστής `//` (floor division) επιστρέφει πάντα `float` όταν τουλάχιστον ένας τελεστής είναι `float`. Το αποτέλεσμα είναι ο μεγαλύτερος ακέραιος που είναι μικρότερος ή ίσος με την κανονική διαίρεση. Εδώ: `17.5 / 3 = 5.833...`, επομένως `17.5 // 3 = 5.0`."
+    },
+    {
+      "id": "7",
+      "section": "theory",
+      "question": "Ποιο είναι το αποτέλεσμα της έκφρασης `2 ** 3` στην Python;",
+      "answer": "`8`\n\n**Εξήγηση:** Ο τελεστής `**` χρησιμοποιείται για ύψωση σε δύναμη: `2 ** 3` σημαίνει 2³."
+    },
+    {
+      "id": "8",
+      "section": "theory",
+      "question": "Τι συμβαίνει αν εκτελέσουμε τον παρακάτω κώδικα και ο χρήστης πληκτρολογήσει `είκοσι`;\n```python\nage = int(input(\"Δώσε ηλικία: \"))\n```",
+      "answer": "Προκαλείται σφάλμα `ValueError`.\n\n**Εξήγηση:** Η `int()` μπορεί να μετατρέψει κείμενο που αναπαριστά ακέραιο αριθμό, όπως `\"20\"`, αλλά όχι μια λέξη όπως `\"είκοσι\"`."
+    },
+    {
+      "id": "9",
+      "section": "theory",
+      "question": "Ποιο είναι το αποτέλεσμα της έκφρασης `not (5 > 2 and 3 == 4)`;",
+      "answer": "`True`\n\n**Εξήγηση:** `5 > 2` είναι `True`, ενώ `3 == 4` είναι `False`. Άρα `True and False` είναι `False` και `not False` είναι `True`."
+    },
+    {
+      "id": "10",
+      "section": "theory",
+      "question": "Ποιο από τα παρακάτω προκαλεί `SyntaxError` στην Python;\n\n- `if x == 5:`\n- `if x == 5`\n- `if (x == 5):`\n- `if x == 5 and y == 2:`",
+      "answer": "`if x == 5`\n\n**Εξήγηση:** Οι εντολές `if`, `elif` και `else` χρειάζονται `:` στο τέλος της συνθήκης."
+    },
+    {
+      "id": "11",
+      "section": "theory",
+      "question": "Τι θα εμφανιστεί στην οθόνη;\n```python\na = 15\nif a < 10:\n    print(\"A\")\nelif a < 20:\n    print(\"B\")\nelif a < 30:\n    print(\"C\")\nelse:\n    print(\"D\")\n```",
+      "answer": "`B`\n\n**Εξήγηση:** Η πρώτη αληθής συνθήκη είναι `a < 20`. Μόλις εκτελεστεί το αντίστοιχο `elif`, οι υπόλοιπες περιπτώσεις παραλείπονται."
+    },
+    {
+      "id": "12",
+      "section": "exercise",
+      "question": "Άσκηση 1 — Βασική έξοδος\n\nΓράψε πρόγραμμα που τυπώνει το όνομά σου και την πόλη σου σε δύο ξεχωριστές γραμμές.",
+      "answer": "```python\nprint(\"Γιώργος\")\nprint(\"Αθήνα\")\n```\n\n**Εξήγηση:** Κάθε `print()` ολοκληρώνεται από προεπιλογή με αλλαγή γραμμής."
+    },
+    {
+      "id": "13",
+      "section": "exercise",
+      "question": "Άσκηση 2 — Πολλά ορίσματα και `sep`\n\nΧρησιμοποίησε ένα μόνο `print()` ώστε να τυπωθεί:\n`Η-Python-είναι-ωραία`\n\nΧρησιμοποίησε την παράμετρο `sep`.",
+      "answer": "```python\nprint(\"Η\", \"Python\", \"είναι\", \"ωραία\", sep=\"-\")\n```\n\n**Εξήγηση:** Η `sep` καθορίζει τι θα μπαίνει ανάμεσα στα ορίσματα της `print()`. Η προεπιλεγμένη τιμή είναι ένα κενό."
+    },
+    {
+      "id": "14",
+      "section": "exercise",
+      "question": "Άσκηση 3 — Μεταβλητές και τύποι\n\nΔήλωσε μεταβλητές `name` (string), `age` (int) και `height` (float) και τύπωσέ τες μαζί σε μία πρόταση.",
+      "answer": "```python\nname = \"Γιώργος\"\nage = 20\nheight = 1.80\nprint(\"Με λένε\", name, \", είμαι\", age, \"ετών και έχω ύψος\", height)\n```"
+    },
+    {
+      "id": "15",
+      "section": "exercise",
+      "question": "Άσκηση 4 — Είσοδος και πρόσθεση\n\nΖήτησε από τον χρήστη δύο ακέραιους αριθμούς και τύπωσε το άθροισμά τους.",
+      "answer": "```python\na = int(input(\"Δώσε πρώτο αριθμό: \"))\nb = int(input(\"Δώσε δεύτερο αριθμό: \"))\nprint(\"Άθροισμα:\", a + b)\n```\n\n**Εξήγηση:** Η `input()` επιστρέφει `str`, επομένως χρησιμοποιούμε `int()` για να πάρουμε ακέραιους αριθμούς."
+    },
+    {
+      "id": "16",
+      "section": "exercise",
+      "question": "Άσκηση 5 — Αριθμητικές πράξεις\n\nΔώσε δύο ακέραιους αριθμούς από τον χρήστη και τύπωσε:\n- το αποτέλεσμα της κανονικής διαίρεσης (`/`)\n- το ακέραιο πηλίκο (`//`)\n- το υπόλοιπο (`%`)\n- το αποτέλεσμα ύψωσης του πρώτου στη δύναμη του δεύτερου (`**`).",
+      "answer": "```python\na = int(input(\"Πρώτος αριθμός: \"))\nb = int(input(\"Δεύτερος αριθμός: \"))\nprint(\"Διαίρεση:\", a / b)\nprint(\"Ακέραιο πηλίκο:\", a // b)\nprint(\"Υπόλοιπο:\", a % b)\nprint(\"Δύναμη:\", a ** b)\n```"
+    },
+    {
+      "id": "17",
+      "section": "exercise",
+      "question": "Άσκηση 6 — Εμβαδόν και περίμετρος\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη το μήκος και το πλάτος ενός ορθογωνίου και εμφανίζει το εμβαδόν και την περίμετρό του.",
+      "answer": "```python\nlength = float(input(\"Δώσε μήκος: \"))\nwidth = float(input(\"Δώσε πλάτος: \"))\n\narea = length * width\nperimeter = 2 * (length + width)\n\nprint(\"Εμβαδόν:\", area)\nprint(\"Περίμετρος:\", perimeter)\n```"
+    },
+    {
+      "id": "18",
+      "section": "exercise",
+      "question": "Άσκηση 7 — Μέσος όρος\n\nΖήτησε από τον χρήστη τρεις αριθμούς και εμφάνισε τον μέσο όρο τους.",
+      "answer": "```python\nnum1 = float(input(\"Δώσε τον πρώτο αριθμό: \"))\nnum2 = float(input(\"Δώσε τον δεύτερο αριθμό: \"))\nnum3 = float(input(\"Δώσε τον τρίτο αριθμό: \"))\n\naverage = (num1 + num2 + num3) / 3\nprint(\"Ο μέσος όρος είναι:\", average)\n```"
+    },
+    {
+      "id": "19",
+      "section": "exercise",
+      "question": "Άσκηση 8 — Μετατροπή θερμοκρασίας\n\nΖήτησε από τον χρήστη θερμοκρασία σε βαθμούς Κελσίου και εμφάνισε την αντίστοιχη θερμοκρασία σε Φαρενάιτ.\n\nΤύπος: `F = C * 9 / 5 + 32`.",
+      "answer": "```python\ncelsius = float(input(\"Δώσε θερμοκρασία σε Κελσίου: \"))\nfahrenheit = celsius * 9 / 5 + 32\nprint(\"Σε Φαρενάιτ:\", fahrenheit)\n```"
+    },
+    {
+      "id": "20",
+      "section": "exercise",
+      "question": "Άσκηση 9 — Μετατροπή τύπου δεδομένων\n\nΔήλωσε `x = \"5\"` και `y = 3`. Μετέτρεψε το `x` σε αριθμό και πρόσθεσε τις δύο τιμές.",
+      "answer": "```python\nx = \"5\"\ny = 3\nprint(int(x) + y)\n```\n\n**Αποτέλεσμα:** `8`\n\n**Εξήγηση:** Το `x` είναι `str`, επομένως χρειάζεται `int(x)` πριν από την αριθμητική πρόσθεση."
+    },
+    {
+      "id": "21",
+      "section": "exercise",
+      "question": "Άσκηση 10 — Υπολογισμός τιμής με ΦΠΑ\n\nΔιάβασε την τιμή ενός προϊόντος ως `float` και εμφάνισε την τιμή μαζί με ΦΠΑ 24%.",
+      "answer": "```python\nprice = float(input(\"Τιμή προϊόντος: \"))\nprice_with_vat = price * 1.24\nprint(\"Τιμή με ΦΠΑ:\", price_with_vat)\n```"
+    },
+    {
+      "id": "22",
+      "section": "exercise",
+      "question": "Άσκηση 11 — Έλεγχος άρτιου αριθμού\n\nΖήτησε έναν ακέραιο αριθμό και τύπωσε `True` αν είναι άρτιος ή `False` αν είναι περιττός.",
+      "answer": "```python\nn = int(input(\"Δώσε αριθμό: \"))\nprint(n % 2 == 0)\n```\n\n**Εξήγηση:** Ένας αριθμός είναι άρτιος όταν το υπόλοιπο της διαίρεσής του με το 2 είναι `0`."
+    },
+    {
+      "id": "23",
+      "section": "exercise",
+      "question": "Άσκηση 12 — Λογικοί τελεστές\n\nΔήλωσε `a = 10` και `b = 20` και τύπωσε το αποτέλεσμα των παρακάτω εκφράσεων:\n\n1. `a < b and a > 0`\n2. `a == b or b > 15`\n3. `not (a == 10)`",
+      "answer": "```python\na = 10\nb = 20\n\nprint(a < b and a > 0)   # True\nprint(a == b or b > 15)  # True\nprint(not (a == 10))     # False\n```"
+    },
+    {
+      "id": "24",
+      "section": "exercise",
+      "question": "Άσκηση 13 — Θετικός, αρνητικός ή μηδέν\n\nΖήτησε έναν αριθμό και εμφάνισε αν είναι θετικός, αρνητικός ή ίσος με μηδέν.",
+      "answer": "```python\nn = float(input(\"Δώσε αριθμό: \"))\n\nif n > 0:\n    print(\"Θετικός\")\nelif n < 0:\n    print(\"Αρνητικός\")\nelse:\n    print(\"Μηδέν\")\n```"
+    },
+    {
+      "id": "25",
+      "section": "exercise",
+      "question": "Άσκηση 14 — Βαθμολογία\n\nΔέξου τον βαθμό ενός μαθητή από 0 έως 100 και εμφάνισε:\n- 90-100: `Άριστα`\n- 70-89: `Πολύ Καλά`\n- 50-69: `Καλά`\n- 0-49: `Ανεπαρκώς`\n\nΧρησιμοποίησε `if/elif/else`.",
+      "answer": "```python\ngrade = float(input(\"Βαθμός: \"))\n\nif grade >= 90:\n    print(\"Άριστα\")\nelif grade >= 70:\n    print(\"Πολύ Καλά\")\nelif grade >= 50:\n    print(\"Καλά\")\nelse:\n    print(\"Ανεπαρκώς\")\n```"
+    },
+    {
+      "id": "26",
+      "section": "exercise",
+      "question": "Άσκηση 15 — Μεγαλύτερος από τρεις αριθμούς\n\nΔέξου τρεις αριθμούς από τον χρήστη και βρες τον μεγαλύτερο, χρησιμοποιώντας μόνο `if/elif/else` και λογικούς τελεστές. Μην χρησιμοποιήσεις τη `max()`.",
+      "answer": "```python\na = float(input(\"1ος αριθμός: \"))\nb = float(input(\"2ος αριθμός: \"))\nc = float(input(\"3ος αριθμός: \"))\n\nif a >= b and a >= c:\n    print(\"Μεγαλύτερος:\", a)\nelif b >= a and b >= c:\n    print(\"Μεγαλύτερος:\", b)\nelse:\n    print(\"Μεγαλύτερος:\", c)\n```"
+    },
+    {
+      "id": "27",
+      "section": "exercise",
+      "question": "Άσκηση 16 — Απλή αριθμομηχανή\n\nΖήτησε δύο αριθμούς και ένα σύμβολο πράξης (`+`, `-`, `*`, `/`) και εμφάνισε το αποτέλεσμα. Αν ο χρήστης δώσει διαφορετικό σύμβολο, εμφάνισε μήνυμα ότι η πράξη δεν υποστηρίζεται.",
+      "answer": "```python\na = float(input(\"1ος αριθμός: \"))\nb = float(input(\"2ος αριθμός: \"))\nop = input(\"Πράξη (+, -, *, /): \")\n\nif op == \"+\":\n    print(a + b)\nelif op == \"-\":\n    print(a - b)\nelif op == \"*\":\n    print(a * b)\nelif op == \"/\":\n    print(a / b)\nelse:\n    print(\"Άγνωστη πράξη\")\n```"
+    },
+    {
+      "id": "28",
+      "section": "exercise",
+      "question": "Άσκηση 17 — Συνδυασμός συνθηκών\n\nΖήτησε ηλικία και μισθό. Αν η ηλικία είναι πάνω από 18 και ο μισθός πάνω από 800, εμφάνισε `Δικαιούται δάνειο`. Διαφορετικά, εμφάνισε `Δεν δικαιούται δάνειο`.\n\nΧρησιμοποίησε τον λογικό τελεστή `and`.",
+      "answer": "```python\nage = int(input(\"Ηλικία: \"))\nsalary = float(input(\"Μισθός: \"))\n\nif age > 18 and salary > 800:\n    print(\"Δικαιούται δάνειο\")\nelse:\n    print(\"Δεν δικαιούται δάνειο\")\n```"
+    },
+    {
+      "id": "29",
+      "section": "exercise",
+      "question": "Άσκηση 18 — Μέτρηση Φωνηέντων\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και μετρά πόσα φωνήεντα περιέχει.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: banana\nΗ λέξη περιέχει 3 φωνήεντα.\n```\n\nΧρησιμοποίησε `while` και `indexing`.",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\nvowels = [\"a\", \"e\", \"i\", \"o\", \"u\"]\n\nwhile user_input != \"quit\":\n    vowels_cnt = 0\n    i = 0\n    while i < len(user_input):\n        if user_input[i] in vowels:\n            vowels_cnt += 1\n        i += 1\n    \n    print(\"Η λέξη περιέχει\", vowels_cnt, \"φωνήεντα\")\n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```"
+    },
+    {
+      "id": "30",
+      "section": "exercise",
+      "question": "Άσκηση 19 — Μέτρηση Συγκεκριμένου Χαρακτήρα\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια συμβολοσειρά και ένα χαρακτήρα και μετρά πόσες φορές εμφανίζεται ο χαρακτήρας.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: banana\nΔώσε έναν χαρακτήρα: a\nΟ χαρακτήρας εμφανίζεται 3 φορές\n```",
+      "answer": "```python\nword = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile word != \"quit\":\n    char = input(\"Δώσε έναν χαρακτήρα ή 'quit': \")\n    \n    while char != \"quit\":\n        counter = 0\n        i = 0\n        \n        while i < len(word):\n            if word[i] == char:\n                counter += 1\n            i += 1\n        \n        print(\"Ο χαρακτήρας εμφανίζεται\", counter, \"φορές\")\n        char = input(\"Δώσε έναν χαρακτήρα ή 'quit': \")\n    \n    word = input(\"Δώσε μια λέξη ή 'quit': \")\n```"
+    },
+    {
+      "id": "31",
+      "section": "exercise",
+      "question": "Άσκηση 20 — Εκτύπωση Χαρακτήρων (Ένας ανά Γραμμή)\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και τυπώνει κάθε χαρακτήρα σε ξεχωριστή γραμμή.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: Python\nP\ny\nt\nh\no\nn\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile user_input != \"quit\":\n    i = 0\n    while i < len(user_input):\n        print(user_input[i])\n        i += 1\n    \n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```"
+    },
+    {
+      "id": "32",
+      "section": "exercise",
+      "question": "Άσκηση 21 — Εκτύπωση Λέξης Ανάποδα\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και την τυπώνει ανάποδα.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: Python\nnohtyP\n```\n\nΧρησιμοποίησε `while` και `indexing`. Μην χρησιμοποιήσεις slicing (`[::-1]`).",
+      "answer": "**Λύση 1:**\n```python\nuser_input = input(\"Δώσε μια λέξη: \")\n\ni = len(user_input) - 1\nreverse = \"\"\n\nwhile i >= 0:\n    reverse = reverse + user_input[i]\n    i -= 1\n\nprint(reverse)\n```\n\n**Λύση 2:**\n```python\nuser_input = input(\"Δώσε μια λέξη: \")\n\ni = len(user_input) - 1\n\nwhile i >= 0:\n    print(user_input[i], end=\"\")\n    i -= 1\n```\n\n**Λύση 3:**\n```python\nuser_input = input(\"dose leksi: \")\ni = 0\n\nwhile i < len(user_input):\n    print(user_input[len(user_input) - i - 1], end=\"\")\n    i += 1\n```"
+    },
+    {
+      "id": "33",
+      "section": "exercise",
+      "question": "Άσκηση 22 — Σύγκριση Πρώτου και Τελευταίου Χαρακτήρα\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και ελέγχει αν ο πρώτος και ο τελευταίος χαρακτήρας είναι ίδιοι.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: radar\nΟ πρώτος και ο τελευταίος χαρακτήρας είναι ίδιοι.\n\nΔώσε μια λέξη: apple\nΟ πρώτος και ο τελευταίος χαρακτήρας είναι διαφορετικοί.\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile user_input != \"quit\":\n    if len(user_input) > 0 and user_input[0] == user_input[len(user_input) - 1]:\n        print(\"Ο πρώτος και ο τελευταίος χαρακτήρας είναι ίδιοι.\")\n    else:\n        print(\"Ο πρώτος και ο τελευταίος χαρακτήρας είναι διαφορετικοί.\")\n    \n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```\n\n**Εναλλακτική λύση:**\n```python\nif len(user_input) > 0 and user_input[0] == user_input[-1]:\n    print(\"Ο πρώτος και ο τελευταίος χαρακτήρας είναι ίδιοι.\")\nelse:\n    print(\"Ο πρώτος και ο τελευταίος χαρακτήρας είναι διαφορετικοί.\")\n```"
+    },
+    {
+      "id": "34",
+      "section": "exercise",
+      "question": "Άσκηση 23 — Σύγκριση Ζευγών Χαρακτήρων \n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και συγκρίνει χαρακτήρες από αντίθετες πλευρές:\n- 1ος ↔ τελευταίος\n- 2ος ↔ δεύτερος-τελευταίος\n- κ.ο.κ.\n\nΠαράδειγμα:\n```\nRADAR\nR = R\nA = A\nD = D\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile user_input != \"quit\":\n    if len(user_input) > 0:\n        i = 0\n        while i < len(user_input) // 2:\n            if user_input[i] == user_input[len(user_input) - 1 - i]:\n                print(user_input[i], \"=\", user_input[len(user_input) - 1 - i])\n            else:\n                print(user_input[i], \"!=\", user_input[len(user_input) - 1 - i])\n            i += 1\n    \n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```\n\n**Σημείωση:** Το `// 2` χρησιμοποιείται για να αποφύγουμε την εξέταση του μεσαίου χαρακτήρα σε λέξεις με περιττό αριθμό γραμμάτων."
+    },
+    {
+      "id": "35",
+      "section": "exercise",
+      "question": "Άσκηση 24 — Έλεγχος Συμμετρικότητας Συμβολοσειράς (Palindromes)\n\nΓράψε πρόγραμμα που ελέγχει αν μια συμβολοσειρά έχει αντιστοιχίζοντες χαρακτήρες από τα δύο άκρα.\n\nΠαράδειγμα:\n```\nRADAR\nR = R\nA = A\nD = D\nΗ συμβολοσειρά είναι συμμετρική.\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile user_input != \"quit\":\n    if len(user_input) > 0:\n        i = 0\n        symmetrical = True\n        \n        while i < len(user_input) // 2:\n            if user_input[i] != user_input[len(user_input) - 1 - i]:\n                symmetrical = False\n            i += 1\n    else:\n        symmetrical = False\n    \n    if symmetrical:\n        print(\"Η συμβολοσειρά είναι συμμετρική.\")\n    else:\n        print(\"Η συμβολοσειρά δεν είναι συμμετρική.\")\n    \n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```"
+    },
+    {
+      "id": "36",
+      "section": "exercise",
+      "question": "Άσκηση 25 — Μέτρηση Ζευγών Χαρακτήρων που Ταιριάζουν\n\nΓράψε πρόγραμμα που μετρά πόσα ζεύγη χαρακτήρων ταιριάζουν όταν συγκρίνεις τη συμβολοσειρά από τα δύο άκρα.\n\nΠαράδειγμα:\n```\nABBA\nΤα ζεύγη είναι:\nA ↔ A\nB ↔ B\nΑποτέλεσμα: Υπάρχουν 2 ταιριάζοντα ζεύγη.\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη ή 'quit': \")\n\nwhile user_input != \"quit\":\n    if len(user_input) > 0:\n        i = 0\n        pairs = 0\n        while i < len(user_input) // 2:\n            if user_input[i] == user_input[len(user_input) - 1 - i]:\n                pairs += 1\n            i += 1\n    else:\n        pairs = 0\n    \n    print(\"Υπάρχουν\", pairs, \"ταιριάζοντα ζεύγη\")\n    print(\"------------------------------------\")\n    user_input = input(\"Δώσε μια λέξη ή 'quit': \")\n```"
+    },
+    {
+      "id": "37",
+      "section": "exercise",
+      "question": "Άσκηση 26 — Επανάληψη Μέχρι Κενή Συμβολοσειρά \n\nΓράψε πρόγραμμα που ζητά επανειλημμένα από τον χρήστη να εισάγει μια λέξη και τυπώνει το μήκος της.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: apple\nΜήκος: 5\nΔώσε μια λέξη: python\nΜήκος: 6\nΔώσε μια λέξη:\n```\n\nΌταν ο χρήστης εισάγει μια κενή συμβολοσειρά, το πρόγραμμα σταματά.",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη: \")\n\nwhile user_input != \"\":\n    print(\"Μήκος:\", len(user_input))\n    user_input = input(\"Δώσε μια λέξη: \")\n```"
+    },
+    {
+      "id": "38",
+      "section": "exercise",
+      "question": "Άσκηση 27 — Εύρεση της Μεγαλύτερης Λέξης\n\nΓράψε πρόγραμμα που ζητά επανειλημμένα από τον χρήστη να εισάγει λέξεις μέχρι να εισάγει μια κενή συμβολοσειρά. Στο τέλος, τυπώνει τη λέξη με το μεγαλύτερο μήκος.\n\nΠαράδειγμα:\n```\nΔώσε μια λέξη: cat\nΔώσε μια λέξη: computer\nΔώσε μια λέξη: apple\nΔώσε μια λέξη:\nΗ μεγαλύτερη λέξη είναι: computer\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη: \")\nbiggest = \"\"\n\nwhile user_input != \"\":\n    if len(user_input) > len(biggest):\n        biggest = user_input\n    user_input = input(\"Δώσε μια λέξη: \")\n\nprint(\"Η μεγαλύτερη λέξη είναι:\", biggest)\n```"
+    },
+    {
+      "id": "39",
+      "section": "exercise",
+      "question": "Άσκηση 28 — Μέτρηση Χαρακτήρα Επανειλημμένα \n\nΓράψε πρόγραμμα που ζητά επανειλημμένα από τον χρήστη:\n- Μια λέξη\n- Έναν χαρακτήρα\n\nΓια κάθε λέξη, μετρα πόσες φορές εμφανίζεται ο χαρακτήρας. Σταματά όταν ο χρήστης εισάγει μια κενή λέξη.",
+      "answer": "```python\nuser_word = input(\"Δώσε μια λέξη: \")\n\nwhile len(user_word) > 0:\n    user_char = input(\"Δώσε έναν χαρακτήρα: \")\n    \n    i = 0\n    char_cnt = 0\n    \n    while i < len(user_word):\n        if user_char == user_word[i]:\n            char_cnt += 1\n        i += 1\n    \n    print(user_char, \"εμφανίζεται\", char_cnt, \"φορά(ες)!\")\n    \n    user_word = input(\"Δώσε μια λέξη: \")\n```"
+    },
+    {
+      "id": "40",
+      "section": "exercise",
+      "question": "Άσκηση 29 — Έλεγχος Πρώτου και Τελευταίου Χαρακτήρα\n\nΓράψε πρόγραμμα που ζητά από τον χρήστη μια λέξη και ελέγχει αν υπάρχει χαρακτήρας που εμφανίζεται και στην αρχή και στο τέλος.\n\nΠαράδειγμα:\n```\nradar → Ναι\npython → Όχι\n```",
+      "answer": "```python\nuser_input = input(\"Δώσε μια λέξη: \")\n\nwhile len(user_input) > 0:\n    if user_input[0] == user_input[len(user_input) - 1]:\n        print(\"Ναι\")\n    else:\n        print(\"Όχι\")\n    \n    user_input = input(\"Δώσε μια λέξη: \")\n```"
+    },
+    {
+      "id": "41",
+      "section": "exercise",
+      "question": "Άσκηση 30 — Ορθογώνιο από Αστεράκια\n\nΓράψε πρόγραμμα που τυπώνει ένα ορθογώνιο από `*`.\n\nΓια παράδειγμα, για `rows = 4` και `columns = 6`:\n```\n* * * * * *\n* * * * * *\n* * * * * *\n* * * * * *\n```",
+      "answer": "```python\nrows = 4\ncolumns = 6\n\nfor i in range(rows):\n    for j in range(columns):\n        print(\"*\", end=\" \")\n    print()\n```"
+    },
+    {
+      "id": "42",
+      "section": "exercise",
+      "question": "Άσκηση 31 — Αύξουσα Αριθμητική Πλέγμα\n\nΤύπωσε το παρακάτω μοτίβο:\n```\n1\n1 2\n1 2 3\n1 2 3 4\n1 2 3 4 5\n```",
+      "answer": "```python\nfor i in range(1, 6):\n    for j in range(1, i + 1):\n        print(j, end=\" \")\n    print()\n```"
+    },
+    {
+      "id": "43",
+      "section": "exercise",
+      "question": "Άσκηση 32 — Μοτίβο Επαναλαμβανόμενου Αριθμού\n\nΤύπωσε:\n```\n1\n2 2\n3 3 3\n4 4 4 4\n5 5 5 5 5\n```",
+      "answer": "```python\nfor i in range(1, 6):\n    for j in range(i):\n        print(i, end=\" \")\n    print()\n```"
+    },
+    {
+      "id": "44",
+      "section": "exercise",
+      "question": "Άσκηση 33 — Φθίνοντα Αστεράκια\n\nΤύπωσε:\n```\n* * * * *\n* * * *\n* * *\n* *\n*\n```",
+      "answer": "```python\nfor i in range(5, 0, -1):\n    for j in range(i):\n        print(\"*\", end=\" \")\n    print()\n```"
+    },
+    {
+      "id": "45",
+      "section": "exercise",
+      "question": "Άσκηση 34 — Μοτίβο Πολλαπλασιασμού Αριθμών\n\nΤύπωσε:\n```\n1 2 3 4 5\n2 4 6 8 10\n3 6 9 12 15\n4 8 12 16 20\n5 10 15 20 25\n```\n\nΠροσπάθησε να το δημιουργήσεις χρησιμοποιώντας **δύο βρόχους**, αντί να γράψεις τους αριθμούς με το χέρι.",
+      "answer": "```python\nfor i in range(1, 6):\n    for j in range(1, 6):\n        print(i * j, end=\" \")\n    print()\n```"
+    },
+    {
+      "id": "46",
+      "section": "exercise",
+      "question": "Άσκηση 35 — Εκτύπωση Μόνο Άρτιων Αριθμών\n\nΧρησιμοποίησε δύο βρόχους για να διατρέξεις τους αριθμούς από `1` έως `5` και τύπωσε τα αποτελέσματα του πολλαπλασιασμού τους, αλλά τύπωσε **μόνο τα άρτια αποτελέσματα**.\n\nΠαράδειγμα:\n```\n2\n4\n6\n8\n10\n4\n8\n12\n...\n```",
+      "answer": "```python\nfor a in range(1, 6):\n    for b in range(1, 6):\n        result = a * b\n        if result % 2 == 0:\n            print(result)\n```"
+    },
+    {
+      "id": "47",
+      "section": "exercise",
+      "question": "Άσκηση 36 — Εύρεση Ζευγαριών\n\nΧρησιμοποίησε δύο βρόχους:\n```python\nfor a in range(1, 11):\n    for b in range(1, 11):\n```\n\nΤύπωσε κάθε ζευγάρι όπου:\n```\na + b == 10\n```\n\nΑναμενόμενα ζευγάρια:\n```\n1 9\n2 8\n3 7\n...\n9 1\n```",
+      "answer": "```python\nfor a in range(1, 11):\n    for b in range(1, 11):\n        if a + b == 10:\n            print(a, b)\n```"
+    },
+    {
+      "id": "48",
+      "section": "exercise",
+      "question": "Άσκηση 37 — Εύρεση Ίσων Ζευγαριών\n\nΧρησιμοποίησε δύο βρόχους από `1` έως `10`.\n\nΤύπωσε ζευγάρια όπου:\n```\na == b\n```\n\nΑναμενόμενα:\n```\n1 1\n2 2\n3 3\n...\n10 10\n```",
+      "answer": "```python\nfor a in range(1, 11):\n    for b in range(1, 11):\n        if a == b:\n            print(a, b)\n```"
+    },
+    {
+      "id": "49",
+      "section": "exercise",
+      "question": "Άσκηση 38 — Ζευγάρια Διαιρετότητας\n\nΧρησιμοποίησε δύο βρόχους από `1` έως `20`.\n\nΤύπωσε `(a, b)` όποτε το `a` διαιρείται από το `b`.\n\nΓια παράδειγμα:\n```\n(2,1)\n(4,1)\n(4,2)\n(6,1)\n(6,2)\n(6,3)\n...\n```",
+      "answer": "```python\nfor a in range(1, 21):\n    for b in range(1, 21):\n        if a != b and a % b == 0:\n            print(f\"({a},{b})\")\n```"
+    },
+    {
+      "id": "50",
+      "section": "exercise",
+      "question": "Άσκηση 39 — Εύρεση Πυθαγόρειων Τριάδων\n\nΈχεις ήδη κάνει κάτι παρόμοιο. Βελτίωσέ το.\n\nΧρησιμοποίησε τρεις βρόχους από `1` έως `20` και τύπωσε συνδυασμούς όπου:\n```\na² + b² = c²\n```\n\nΓια παράδειγμα:\n```\n3 4 5\n5 12 13\n...\n```\n\n**Πρόκληση:** απόφυγε διπλότυπα όπως ταυτόχρονα:\n```\n3 4 5\n4 3 5\n```",
+      "answer": "```python\nfor a in range(1, 21):\n    for b in range(a, 21):\n        for c in range(b, 21):\n            if a ** 2 + b ** 2 == c ** 2:\n                print(a, b, c)\n```\n\n**Εξήγηση:** Ξεκινώντας το `b` από το `a` και το `c` από το `b` (αντί για `1`), εξασφαλίζουμε ότι `a <= b <= c`, οπότε δεν εμφανίζονται διπλότυπες τριάδες με διαφορετική σειρά."
+    },
+    {
+      "id": "51",
+      "section": "exercise",
+      "question": "Άσκηση 40 — Μέτρηση Φίλων σε ένα Πάρτι\n\nΈχεις:\n```python\nfriends = [\"Anna\", \"John\", \"Maria\", \"George\"]\nguests = [\"John\", \"Peter\", \"Maria\", \"Chris\", \"George\"]\n```\n\nΧρησιμοποίησε δύο βρόχους (`for`) για να βρεις πόσοι φίλοι είναι καλεσμένοι.\n\nΑναμενόμενο:\n```\n3\n```\n\nΜην χρησιμοποιήσεις:\n```python\nif friend in guests\n```\n\nΓια αυτήν την άσκηση, χρησιμοποίησε σκόπιμα **δύο βρόχους**.",
+      "answer": "```python\nfriends = [\"Anna\", \"John\", \"Maria\", \"George\"]\nguests = [\"John\", \"Peter\", \"Maria\", \"Chris\", \"George\"]\n\ncount = 0\nfor friend in friends:\n    for guest in guests:\n        if friend == guest:\n            count += 1\n\nprint(count)\n```"
+    },
+    {
+      "id": "52",
+      "section": "exercise",
+      "question": "Άσκηση 41 — Εκτύπωση Κοινών Ονομάτων\n\nΧρησιμοποιώντας τις ίδιες λίστες, τύπωσε τους φίλους που είναι επίσης καλεσμένοι.\n\nΑναμενόμενο:\n```\nJohn\nMaria\nGeorge\n```",
+      "answer": "```python\nfriends = [\"Anna\", \"John\", \"Maria\", \"George\"]\nguests = [\"John\", \"Peter\", \"Maria\", \"Chris\", \"George\"]\n\nfor friend in friends:\n    for guest in guests:\n        if friend == guest:\n            print(friend)\n```"
+    },
+    {
+      "id": "53",
+      "section": "exercise",
+      "question": "Άσκηση 42 — Εύρεση Κοινών Αριθμών\n\nΔίνεται:\n```python\nnumbers1 = [1, 4, 7, 9, 12]\nnumbers2 = [2, 4, 6, 9, 10, 12]\n```\n\nΧρησιμοποίησε ένθετους βρόχους για να τυπώσεις τους αριθμούς που υπάρχουν και στις δύο λίστες.\n\nΑναμενόμενο:\n```\n4\n9\n12\n```",
+      "answer": "```python\nnumbers1 = [1, 4, 7, 9, 12]\nnumbers2 = [2, 4, 6, 9, 10, 12]\n\nfor n1 in numbers1:\n    for n2 in numbers2:\n        if n1 == n2:\n            print(n1)\n```"
+    },
+    {
+      "id": "54",
+      "section": "exercise",
+      "question": "Άσκηση 43 — Εύρεση Διπλότυπων Τιμών\n\nΔίνεται:\n```python\nnumbers = [3, 7, 2, 3, 9, 7, 5]\n```\n\nΧρησιμοποίησε ένθετους βρόχους για να βρεις τιμές που εμφανίζονται περισσότερες από μία φορές.\n\nΑναμενόμενο:\n```\n3\n7\n```\n\nΑυτή η άσκηση απαιτεί να σκεφτείς προσεκτικά **ποιος βρόχος ελέγχει τι**.",
+      "answer": "```python\nnumbers = [3, 7, 2, 3, 9, 7, 5]\nfound = []\n\nfor i in range(len(numbers)):\n    for j in range(i + 1, len(numbers)):\n        if numbers[i] == numbers[j] and numbers[i] not in found:\n            print(numbers[i])\n            found.append(numbers[i])\n```\n\n**Εξήγηση:** Ο εσωτερικός βρόχος ξεκινά από `i + 1` ώστε να συγκρίνει κάθε στοιχείο μόνο με τα επόμενα, αποφεύγοντας διπλές συγκρίσεις. Η λίστα `found` εξασφαλίζει ότι κάθε διπλότυπη τιμή τυπώνεται μία μόνο φορά."
+    },
+    {
+      "id": "55",
+      "section": "exercise",
+      "question": "Άσκηση 44 — Τρεις Προσπάθειες\n\nΟ κρυφός αριθμός είναι:\n```python\nhidden_number = 7\n```\n\nΔώσε στον χρήστη **3 προσπάθειες** για να τον μαντέψει.\n\nΜετά από κάθε λανθασμένη μαντεψιά, πες του αν ο κρυφός αριθμός είναι μεγαλύτερος ή μικρότερος.\n\nΠαράδειγμα:\n```\nΜαντεψιά: 4\nΟ κρυφός αριθμός είναι μεγαλύτερος.\n\nΜαντεψιά: 9\nΟ κρυφός αριθμός είναι μικρότερος.\n\nΜαντεψιά: 7\nΣωστά!\n```",
+      "answer": "```python\nhidden_number = 7\nattempts = 0\n\nwhile attempts < 3:\n    guess = int(input(\"Μαντεψιά: \"))\n    \n    if guess == hidden_number:\n        print(\"Σωστά!\")\n        break\n    elif guess < hidden_number:\n        print(\"Ο κρυφός αριθμός είναι μεγαλύτερος.\")\n    else:\n        print(\"Ο κρυφός αριθμός είναι μικρότερος.\")\n    \n    attempts += 1\n```"
+    },
+    {
+      "id": "56",
+      "section": "exercise",
+      "question": "Άσκηση 45 — Ζήτησε Επανειλημμένα Αριθμούς\n\nΖήτησε από τον χρήστη να εισάγει **5 αριθμούς**.\n\nΓια κάθε αριθμό, τύπωσε τον πίνακα πολλαπλασιασμού του από `1` έως `5`.\n\nΓια παράδειγμα, αν ο χρήστης δώσει `3`:\n```\n3\n6\n9\n12\n15\n```\n\nΘα χρειαστείς έναν βρόχο για να ελέγξεις τις **5 εισόδους** και έναν άλλο για να δημιουργήσεις τον πίνακα πολλαπλασιασμού.",
+      "answer": "```python\ncount = 0\n\nwhile count < 5:\n    number = int(input(\"Δώσε αριθμό: \"))\n    \n    i = 1\n    while i <= 5:\n        print(number * i)\n        i += 1\n    \n    count += 1\n```"
+    },
+    {
+      "id": "57",
+      "section": "exercise",
+      "question": "Άσκηση 46 — Προσπάθειες Κωδικού Πρόσβασης\n\nΟρίζεις:\n```python\ncorrect_password = \"python123\"\n```\n\nΔώσε στον χρήστη το πολύ **3 προσπάθειες**.\n\nΑν ο κωδικός είναι σωστός:\n```\nAccess granted\n```\n\nΔιαφορετικά:\n```\nWrong password\n```\n\nΜετά από τρεις λανθασμένες προσπάθειες:\n```\nAccess denied\n```",
+      "answer": "```python\ncorrect_password = \"python123\"\nattempts = 0\n\nwhile attempts < 3:\n    password = input(\"Δώσε κωδικό: \")\n    \n    if password == correct_password:\n        print(\"Access granted\")\n        break\n    else:\n        print(\"Wrong password\")\n    \n    attempts += 1\nelse:\n    print(\"Access denied\")\n```"
+    },
+    {
+      "id": "58",
+      "section": "exercise",
+      "question": "Άσκηση 47 — Εύρεση Αριθμών με Ειδική Ιδιότητα\n\nΧρησιμοποίησε τρεις βρόχους:\n```python\nfor a in range(1, 10):\n    for b in range(1, 10):\n        for c in range(1, 10):\n```\n\nΤύπωσε συνδυασμούς όπου:\n```\na + b + c == 10\n```\n\nΓια παράδειγμα:\n```\n1 1 8\n1 2 7\n1 3 6\n...\n```",
+      "answer": "```python\nfor a in range(1, 10):\n    for b in range(1, 10):\n        for c in range(1, 10):\n            if a + b + c == 10:\n                print(a, b, c)\n```"
+    },
+    {
+      "id": "59",
+      "section": "exercise",
+      "question": "Άσκηση 48 — Εύρεση του Μεγαλύτερου Αθροίσματος\n\nΔίνεται:\n```python\nnumbers = [1, 2, 3, 4, 5]\n```\n\nΧρησιμοποίησε δύο βρόχους για να βρεις το ζευγάρι αριθμών με το μεγαλύτερο άθροισμα.\n\nΑναμενόμενο:\n```\n4 + 5 = 9\n```\n\nΜην χρησιμοποιήσεις `max()`.",
+      "answer": "```python\nnumbers = [1, 2, 3, 4, 5]\n\nbest_sum = 0\nbest_a = 0\nbest_b = 0\n\nfor i in range(len(numbers)):\n    for j in range(i + 1, len(numbers)):\n        current_sum = numbers[i] + numbers[j]\n        if current_sum > best_sum:\n            best_sum = current_sum\n            best_a = numbers[i]\n            best_b = numbers[j]\n\nprint(f\"{best_a} + {best_b} = {best_sum}\")\n```"
+    },
+    {
+      "id": "60",
+      "section": "exercise",
+      "question": "Άσκηση 49 — Πρόβλημα Πάρτι (Δυσκολότερη Εκδοχή)\n\nΈχεις:\n```python\nfriends = [\"Anna\", \"John\", \"Maria\", \"George\"]\n```\n\nΤο πρόγραμμα ζητά **10 καλεσμένους**, έναν έναν.\n\nΣτο τέλος:\n\n- Αν τουλάχιστον **2 φίλοι** είναι καλεσμένοι → `\"I will go to the party!\"`\n- Διαφορετικά → `\"I won't go!\"`",
+      "answer": "```python\nfriends = [\"Anna\", \"John\", \"Maria\", \"George\"]\nguests = []\n\ncount = 0\nwhile count < 10:\n    guest = input(\"Δώσε καλεσμένο: \")\n    guests.append(guest)\n    count += 1\n\nfriends_count = 0\nfor friend in friends:\n    for guest in guests:\n        if friend == guest:\n            friends_count += 1\n\nif friends_count >= 2:\n    print(\"I will go to the party!\")\nelse:\n    print(\"I won't go!\")\n```"
     }
   ]
 }
