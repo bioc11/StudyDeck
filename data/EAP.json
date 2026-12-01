@@ -41,6 +41,18 @@
           "description": "Βασικές ασκήσεις και ερωτήσεις θεωρίας στην Python",
           "dataFile": "data/EAP/PlhPro/PlhProPythonSet1.json",
           "cards": []
+        },
+        {
+          "title": "Python — Σετ 2: Πλειάδες (Tuples)",
+          "description": "Θεωρία και ασκήσεις για πλειάδες στην Python",
+          "dataFile": "data/EAP/PlhPro/PlhProPythonSet2.json",
+          "cards": []
+        },
+        {
+          "title": "Python — Σετ 2: Πλειάδες (Ελληνικά)",
+          "description": "Θεωρία και ασκήσεις για πλειάδες στην Python στα ελληνικά",
+          "dataFile": "data/EAP/PlhPro/PlhProPythonSet2Greek.json",
+          "cards": []
         }
       ]
     }

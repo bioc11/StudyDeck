@@ -1,0 +1,234 @@
+{
+  "title": "Python - Tuples: Theory & Exercises",
+  "description": "Theory questions and progressive exercises about Python tuples, including indexing, immutability, loops, and nested-loop practice.",
+  "cards": [
+    {
+      "id": "1",
+      "section": "theory",
+      "question": "What is a tuple?\n\nExplain in your own words what a tuple is and what it is used for.",
+      "answer": "A tuple is an ordered collection of values. It is useful for keeping related values together when the collection should not be changed. A tuple can contain values of different types."
+    },
+    {
+      "id": "2",
+      "section": "theory",
+      "question": "How do you create a tuple?\n\nWhich of these are tuples?\n```python\na = (1, 2, 3)\nb = 1, 2, 3\nc = [1, 2, 3]\nd = (1)\ne = (1,)\n```\n\nFor each one, say whether it is a tuple or not.",
+      "answer": "- `a` is a tuple.\n- `b` is a tuple; commas can create a tuple without parentheses.\n- `c` is a list.\n- `d` is an integer, not a tuple.\n- `e` is a tuple with one item."
+    },
+    {
+      "id": "3",
+      "section": "theory",
+      "question": "Why is `e` a tuple but `d` isn't?\n```python\nd = (1)\ne = (1,)\n```\n\nWhat is the important role of the comma?",
+      "answer": "The comma makes the value a tuple. Parentheses alone only group the expression, so `(1)` is the integer `1`. The trailing comma in `(1,)` creates a one-item tuple."
+    },
+    {
+      "id": "4",
+      "section": "theory",
+      "question": "What does immutable mean?\n\nExplain what this means for a tuple:\n```python\nnumbers = (10, 20, 30)\n```\n\nCan you change `20` to `50`?",
+      "answer": "Immutable means the tuple's items cannot be reassigned after the tuple is created. You cannot change `numbers[1]` from `20` to `50`; that assignment raises a `TypeError`. You can create a different tuple containing the desired values."
+    },
+    {
+      "id": "5",
+      "section": "theory",
+      "question": "Tuple vs list\n\nWhat is the main difference between these?\n```python\nnumbers = [1, 2, 3]\n```\n```python\nnumbers = (1, 2, 3)\n```",
+      "answer": "A list is mutable, so its items can be changed. A tuple is immutable, so its items cannot be reassigned after creation. Lists use square brackets; tuples are commonly written with parentheses and commas."
+    },
+    {
+      "id": "6",
+      "section": "theory",
+      "question": "Can a tuple contain different types?\n\nWhat will this contain? Is it valid?\n```python\nperson = (\"Anna\", 25, 1.72)\n```",
+      "answer": "Yes, this is valid. The tuple contains the string `\"Anna\"`, the integer `25`, and the float `1.72`."
+    },
+    {
+      "id": "7",
+      "section": "theory",
+      "question": "Indexing\n\nGiven:\n```python\nnumbers = (10, 20, 30, 40, 50)\n```\n\nWhat is the result of each expression?\n```python\nnumbers[0]\nnumbers[2]\nnumbers[-1]\nnumbers[-2]\n```",
+      "answer": "- `numbers[0]` is `10`.\n- `numbers[2]` is `30`.\n- `numbers[-1]` is `50`.\n- `numbers[-2]` is `40`."
+    },
+    {
+      "id": "8",
+      "section": "theory",
+      "question": "`len()`\n\nWhat will this print?\n```python\nnumbers = (5, 10, 15, 20)\n\nprint(len(numbers))\n```",
+      "answer": "It prints `4`, because the tuple contains four items."
+    },
+    {
+      "id": "9",
+      "section": "theory",
+      "question": "Can you use a tuple in a `for` loop?\n\nWill this work? Why?\n```python\nnumbers = (10, 20, 30)\n\nfor number in numbers:\n    print(number)\n```",
+      "answer": "Yes. A tuple is iterable, so the loop visits its items in order and prints `10`, `20`, and `30`, each on its own line."
+    },
+    {
+      "id": "10",
+      "section": "theory",
+      "question": "What happens here? Will Python accept it? What kind of error would you expect?\n```python\nnumbers = (10, 20, 30)\n\nnumbers[1] = 50\n```",
+      "answer": "Python raises a `TypeError` because tuple items do not support assignment. Tuples are immutable."
+    },
+    {
+      "id": "11",
+      "section": "theory",
+      "question": "Predict the output.\n```python\nnumbers = (10, 20, 30, 40)\n\nprint(numbers[1])\nprint(numbers[-1])\n```",
+      "answer": "```text\n20\n40\n```"
+    },
+    {
+      "id": "12",
+      "section": "theory",
+      "question": "Predict the output.\n```python\nanimals = (\"cat\", \"dog\", \"bird\")\n\nfor animal in animals:\n    print(animal)\n```",
+      "answer": "```text\ncat\ndog\nbird\n```"
+    },
+    {
+      "id": "13",
+      "section": "theory",
+      "question": "Predict the output.\n```python\ndata = (\"Python\", 10, 3.5)\n\nprint(data[0])\nprint(data[1])\nprint(data[2])\n```",
+      "answer": "```text\nPython\n10\n3.5\n```"
+    },
+    {
+      "id": "14",
+      "section": "theory",
+      "question": "What is the type of each?\n```python\na = (1, 2, 3)\nb = [1, 2, 3]\nc = (1)\nd = (1,)\n```\n\nYou can use `type(...)` to verify your answers afterward.",
+      "answer": "- `type(a)` is `<class 'tuple'>`.\n- `type(b)` is `<class 'list'>`.\n- `type(c)` is `<class 'int'>`.\n- `type(d)` is `<class 'tuple'>`."
+    },
+    {
+      "id": "15",
+      "section": "exercise",
+      "question": "Create and print a tuple\n\nCreate a tuple containing the five numbers `10, 20, 30, 40, 50`. Print the tuple, then print its length.",
+      "answer": "```python\nnumbers = (10, 20, 30, 40, 50)\nprint(numbers)\nprint(len(numbers))\n```\n\nThe length printed is `5`."
+    },
+    {
+      "id": "16",
+      "section": "exercise",
+      "question": "Access specific elements\n\nCreate:\n```python\ncolors = (\"red\", \"green\", \"blue\", \"yellow\", \"black\")\n```\n\nPrint the first color, the third color, and the last color.",
+      "answer": "```python\ncolors = (\"red\", \"green\", \"blue\", \"yellow\", \"black\")\n\nprint(colors[0])\nprint(colors[2])\nprint(colors[-1])\n```\n\nThis prints `red`, `blue`, and `black`."
+    },
+    {
+      "id": "17",
+      "section": "exercise",
+      "question": "Positive and negative indexing\n\nUsing `numbers = (10, 20, 30, 40, 50)`, print `50` using negative indexing. Then print `20` using negative indexing.",
+      "answer": "```python\nnumbers = (10, 20, 30, 40, 50)\n\nprint(numbers[-1])\nprint(numbers[-4])\n```"
+    },
+    {
+      "id": "18",
+      "section": "exercise",
+      "question": "Loop through a tuple\n\nCreate `friends = (\"Anna\", \"John\", \"Maria\", \"George\")`. Use a `for` loop to print every friend.",
+      "answer": "```python\nfriends = (\"Anna\", \"John\", \"Maria\", \"George\")\n\nfor friend in friends:\n    print(friend)\n```"
+    },
+    {
+      "id": "19",
+      "section": "exercise",
+      "question": "Count values\n\nGiven `numbers = (1, 5, 2, 5, 7, 5, 3)`, find how many times `5` appears. First try a loop and a counter, also investigate `count()`.",
+      "answer": "Using a loop and counter:\n```python\nnumbers = (1, 5, 2, 5, 7, 5, 3)\ncount = 0\n\nfor number in numbers:\n    if number == 5:\n        count += 1\n\nprint(count)\n```\n\nThis prints `3`. Tuples also have a `count()` method: `print(numbers.count(5))`."
+    },
+    {
+      "id": "20",
+      "section": "exercise",
+      "question": "Find the largest value\n\nGiven `numbers = (12, 5, 27, 8, 19)`, find the largest number. Do not use `max()`; use a loop as you would when finding the maximum in a list.",
+      "answer": "```python\nnumbers = (12, 5, 27, 8, 19)\nlargest = numbers[0]\n\nfor number in numbers:\n    if number > largest:\n        largest = number\n\nprint(largest)\n```\n\nThis prints `27`."
+    },
+    {
+      "id": "21",
+      "section": "exercise",
+      "question": "Count even numbers\n\nGiven `numbers = (4, 7, 12, 9, 20, 15, 8)`, use a loop to count how many numbers are even. Expected result: `4`.",
+      "answer": "```python\nnumbers = (4, 7, 12, 9, 20, 15, 8)\neven_count = 0\n\nfor number in numbers:\n    if number % 2 == 0:\n        even_count += 1\n\nprint(even_count)\n```"
+    },
+    {
+      "id": "22",
+      "section": "exercise",
+      "question": "Sum the numbers\n\nGiven `numbers = (5, 10, 15, 20, 25)`, use a loop to calculate the sum. Expected result: `75`. Do not use `sum()`.",
+      "answer": "```python\nnumbers = (5, 10, 15, 20, 25)\ntotal = 0\n\nfor number in numbers:\n    total += number\n\nprint(total)\n```"
+    },
+    {
+      "id": "23",
+      "section": "exercise",
+      "question": "Find a name\n\nGiven `friends = (\"Anna\", \"John\", \"Maria\", \"George\")`, ask the user for a name and check whether it exists in the tuple. For example, entering `Maria` should print `Maria is my friend!`.",
+      "answer": "```python\nfriends = (\"Anna\", \"John\", \"Maria\", \"George\")\nname = input(\"Give me a name: \")\n\nif name in friends:\n    print(name, \"is my friend!\")\nelse:\n    print(name, \"is not my friend.\")\n```"
+    },
+    {
+      "id": "24",
+      "section": "exercise",
+      "question": "Find common values\n\nGiven:\n```python\nnumbers1 = (1, 4, 7, 9, 12)\nnumbers2 = (2, 4, 6, 9, 10, 12)\n```\n\nUse nested loops to find the numbers that appear in both tuples. Expected output: `4`, `9`, and `12`. Do not use `in` for the comparison.",
+      "answer": "```python\nnumbers1 = (1, 4, 7, 9, 12)\nnumbers2 = (2, 4, 6, 9, 10, 12)\n\nfor number1 in numbers1:\n    for number2 in numbers2:\n        if number1 == number2:\n            print(number1)\n```"
+    },
+    {
+      "id": "25",
+      "section": "exercise",
+      "question": "Tuple of guests\n\nGiven:\n```python\nfriends = (\"Anna\", \"John\", \"Maria\", \"George\")\nguests = (\"Peter\", \"John\", \"Chris\", \"Maria\", \"Tom\")\n```\n\nUse nested loops to count how many friends are guests. Expected count: `2`. Then print `I will go to the party!` if at least two friends are attending.",
+      "answer": "```python\nfriends = (\"Anna\", \"John\", \"Maria\", \"George\")\nguests = (\"Peter\", \"John\", \"Chris\", \"Maria\", \"Tom\")\nfriend_count = 0\n\nfor friend in friends:\n    for guest in guests:\n        if friend == guest:\n            friend_count += 1\n\nprint(friend_count)\nif friend_count >= 2:\n    print(\"I will go to the party!\")\n```"
+    },
+    {
+      "id": "26",
+      "section": "exercise",
+      "question": "Can you change a tuple?\n\nStart with `numbers = (10, 20, 30)`. Try to change `20` to `50`. You will get an error. How could you create a new tuple containing `10, 50, 30`?",
+      "answer": "You cannot change an item in the original tuple; assigning to `numbers[1]` raises a `TypeError`. Create a new tuple instead, for example:\n```python\nnumbers = (10, 20, 30)\nnew_numbers = (numbers[0], 50, numbers[2])\nprint(new_numbers)\n```\n\nThis prints `(10, 50, 30)`. The original tuple remains unchanged."
+    },
+    {
+      "id": "27",
+      "section": "exercise",
+      "question": "### Tuples\n\n**1. Tuple information**\n\nCreate this tuple:\n\n```python\nnumbers = (4, 7, 2, 7, 9, 7, 1, 5)\n```\n\nPrint:\n\n- the number of elements\n- the number `7` appears\n- the position (index) of the first `9`\n- the largest number\n- the smallest number",
+      "answer": "```python\nnumbers = (4, 7, 2, 7, 9, 7, 1, 5)\n\nprint(len(numbers))\nprint(numbers.count(7))\nprint(numbers.index(9))\nprint(max(numbers))\nprint(min(numbers))\n```\n\nOutput:\n```text\n8\n3\n4\n9\n1\n```\n\nThe tuple has 8 elements, the value `7` appears 3 times, the first `9` is at index `4`, the largest value is `9`, and the smallest value is `1`."
+    },
+    {
+      "id": "28",
+      "section": "exercise",
+      "question": "### Tuples\n\n**2. Tuple → list → tuple**\n\nCreate a tuple containing 5 numbers.\n\n1. Convert it to a list.\n2. Add two more numbers to the list.\n3. Remove one number from the list.\n4. Convert the list back to a tuple.\n5. Print the final tuple.",
+      "answer": "```python\nnumbers = (10, 20, 30, 40, 50)\nmy_list = list(numbers)\nmy_list.extend([60, 70])\nmy_list.pop(2)\nfinal_tuple = tuple(my_list)\nprint(final_tuple)\n```\n\nExample output:\n```text\n(10, 20, 40, 50, 60, 70)\n```\n\nThis is one valid answer. The exact final tuple depends on which item you remove from the list."
+    },
+    {
+      "id": "29",
+      "section": "exercise",
+      "question": "### Tuples\n\n**3. Even numbers from a tuple**\n\nGiven:\n\n```python\nnumbers = (3, 8, 12, 5, 7, 20, 11, 14)\n```\n\nCreate a new tuple containing only the even numbers.\n\nExpected:\n```python\n(8, 12, 20, 14)\n```\n\nTry doing it first with a loop, without a list comprehension.",
+      "answer": "```python\nnumbers = (3, 8, 12, 5, 7, 20, 11, 14)\neven_numbers = ()\n\nfor number in numbers:\n    if number % 2 == 0:\n        even_numbers = even_numbers + (number,)\n\nprint(even_numbers)\n```\n\nOutput:\n```text\n(8, 12, 20, 14)\n```"
+    },
+    {
+      "id": "30",
+      "section": "exercise",
+      "question": "### Lists + Tuples\n\n**4. Separate the numbers**\n\nGiven:\n\n```python\nnumbers = (4, 11, 8, 3, 15, 6, 20, 7)\n```\n\nCreate two lists:\n\n```python\neven = [...]\nodd = [...]\n```\n\nPut every number into the appropriate list.",
+      "answer": "```python\nnumbers = (4, 11, 8, 3, 15, 6, 20, 7)\neven = []\nodd = []\n\nfor number in numbers:\n    if number % 2 == 0:\n        even.append(number)\n    else:\n        odd.append(number)\n\nprint(even)\nprint(odd)\n```\n\nOutput:\n```text\n[4, 8, 6, 20]\n[11, 3, 15, 7]\n```"
+    },
+    {
+      "id": "31",
+      "section": "exercise",
+      "question": "### Lists + Tuples\n\n**5. Tuple of names**\n\nCreate a tuple:\n\n```python\nnames = (\"Maria\", \"George\", \"Anna\", \"John\", \"Maria\", \"Peter\")\n```\n\nAsk the user for a name and print:\n\n- whether the name exists\n- how many times it appears\n\nExample:\n```python\nGive a name: Maria\nMaria appears 2 times.\n```",
+      "answer": "```python\nnames = (\"Maria\", \"George\", \"Anna\", \"John\", \"Maria\", \"Peter\")\nname = input(\"Give a name: \")\n\nif name in names:\n    print(name, \"appears\", names.count(name), \"times.\")\nelse:\n    print(name, \"does not exist.\")\n```\n\nExample output:\n```text\nGive a name: Maria\nMaria appears 2 times.\n```"
+    },
+    {
+      "id": "32",
+      "section": "exercise",
+      "question": "### 2D Lists\n\n**6. Sum every row**\n\nGiven:\n\n```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n```\n\nCalculate and print the sum of each row:\n\n```text\nRow 1 sum: 6\nRow 2 sum: 15\nRow 3 sum: 24\n```\n\nUse nested loops.",
+      "answer": "```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n\nfor row in array:\n    total = 0\n    for element in row:\n        total += element\n    print(total)\n```"
+    },
+    {
+      "id": "33",
+      "section": "exercise",
+      "question": "### 2D Lists\n\n**8. Find the largest element**\n\nGiven:\n\n```python\narray = [\n    [4, 8, 2],\n    [10, 3, 7],\n    [6, 15, 1]\n]\n```\n\nFind the largest number using nested loops.\n\nExpected:\n```text\nLargest: 15\n```\n\nDo **not** use `max()`.",
+      "answer": "```python\narray = [\n    [4, 8, 2],\n    [10, 3, 7],\n    [6, 15, 1]\n]\n\nlargest = array[0][0]\n\nfor row in array:\n    for number in row:\n        if number > largest:\n            largest = number\n\nprint(\"Largest:\", largest)\n```\n\nOutput:\n```text\nLargest: 15\n```"
+    },
+    {
+      "id": "34",
+      "section": "exercise",
+      "question": "### 2D Lists\n\n**9. Count positive and negative numbers**\n\nAsk the user for the number of rows and columns.\n\nThen fill a 2D list with integers.\n\nAfterwards, count how many numbers are:\n\n- positive\n- negative\n- zero\n\nExample:\n```text\nGive number of rows: 2\nGive number of columns: 3\n\nGive element: 4\nGive element: -2\nGive element: 0\nGive element: -7\nGive element: 5\nGive element: 3\n\nPositive: 3\nNegative: 2\nZero: 1\n```",
+      "answer": "```python\nrows = int(input(\"Give number of rows: \") )\ncolumns = int(input(\"Give number of columns: \") )\n\narray = []\nfor _ in range(rows):\n    row = []\n    for _ in range(columns):\n        value = int(input(\"Give element: \") )\n        row.append(value)\n    array.append(row)\n\npositive = 0\nnegative = 0\nzero = 0\n\nfor row in array:\n    for value in row:\n        if value > 0:\n            positive += 1\n        elif value < 0:\n            negative += 1\n        else:\n            zero += 1\n\nprint(\"Positive:\", positive)\nprint(\"Negative:\", negative)\nprint(\"Zero:\", zero)\n```\n\nExample output:\n```text\nPositive: 3\nNegative: 2\nZero: 1\n```"
+    },
+    {
+      "id": "35",
+      "section": "exercise",
+      "question": "### 2D Lists\n\n**7. Sum every column**\n\nUsing the same array:\n\n```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n```\n\nCalculate the sum of each column:\n\n```text\nColumn 1 sum: 12\nColumn 2 sum: 15\nColumn 3 sum: 18\n```\n\nThis is a good exercise because you have to think differently about the indexes.",
+      "answer": "```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n\nfor col in range(len(array[0])):\n    total = 0\n    for row in range(len(array)):\n        total += array[row][col]\n    print(f\"Column {col + 1} sum: {total}\")\n```\n\nOutput:\n```text\nColumn 1 sum: 12\nColumn 2 sum: 15\nColumn 3 sum: 18\n```"
+    },
+    {
+      "id": "36",
+      "section": "exercise",
+      "question": "### A little more challenging\n\n**10. Find the position of a number**\n\nGiven:\n\n```python\narray = [\n    [4, 8, 2],\n    [10, 3, 7],\n    [6, 15, 1]\n]\n```\n\nAsk the user for a number.\n\nFind its row and column.\n\nFor example:\n```text\nGive a number: 15\n\n15 found at row 2, column 1\n```\n\nRemember that Python indexes start at `0`, so internally it is:\n\n```python\narray[2][1]\n```",
+        "answer": "```python\narray = [\n    [4, 8, 2],\n    [10, 3, 7],\n    [6, 15, 1]\n]\n\nnumber = int(input(\"Give a number: \") )\n\nfound = False\nfor row_index in range(len(array)):\n    for col_index in range(len(array[row_index])):\n        if array[row_index][col_index] == number:\n            print(f\"{number} found at row {row_index}, column {col_index}\")\n            found = True\n            break\n    if found:\n        break\n```\n\nExample output:\n```text\nGive a number: 15\n15 found at row 2, column 1\n```"
+    },
+    {
+      "id": "37",
+      "section": "exercise",
+      "question": "### A little more challenging\n\n**11. Main diagonal**\n\nGiven:\n\n```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n```\n\nPrint the elements of the main diagonal:\n\n```text\n1 5 9\n```\n\nThen calculate their sum:\n\n```text\nSum: 15\n```\n\nThis is a particularly useful exercise for understanding why `array[i][i]` works.",
+      "answer": "```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6],\n    [7, 8, 9]\n]\n\nfor i in range(len(array)):\n    print(array[i][i], end=\" \")\nprint()\n\ntotal = 0\nfor i in range(len(array)):\n    total += array[i][i]\n\nprint(\"Sum:\", total)\n```\n\nOutput:\n```text\n1 5 9 \nSum: 15\n```"
+    },
+    {
+      "id": "38",
+      "section": "exercise",
+      "question": "### A little more challenging\n\n**12. Matrix transpose**\n\nGiven:\n\n```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6]\n]\n```\n\nCreate a new 2D list where the rows become columns:\n\n```text\n1 4\n2 5\n3 6\n```\n\nSo:\n\n```python\n[\n    [1, 2, 3],\n    [4, 5, 6]\n]\n```\n\nbecomes:\n\n```python\n[\n    [1, 4],\n    [2, 5],\n    [3, 6]\n]",
+      "answer": "```python\narray = [\n    [1, 2, 3],\n    [4, 5, 6]\n]\n\ntransposed = []\nfor col in range(len(array[0])):\n    new_row = []\n    for row in range(len(array)):\n        new_row.append(array[row][col])\n    transposed.append(new_row)\n\nfor row in transposed:\n    print(row)\n```\n\nOutput:\n```text\n[1, 4]\n[2, 5]\n[3, 6]\n```"
+    }
+  ]
+}
